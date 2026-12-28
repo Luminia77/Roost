@@ -1,0 +1,29 @@
+----------------------------------------------------------------------------
+CrystalDiskInfo 9.9.6 (C) 2008-2026 hiyohiyo
+----------------------------------------------------------------------------
+ (01) EXAMPLE HDD BAD
+----------------------------------------------------------------------------
+           Model : EXAMPLE HDD BAD
+        Firmware : EX200
+   Serial Number : TESTSERIALBAD001
+       Disk Size : 2000.3 GB (8.4/137.4/2000.3/2000.3)
+  Rotation Rate : 5400 RPM
+       Interface : Serial ATA
+   Transfer Mode : SATA/600 | SATA/600
+  Power On Hours : 28699 hours
+  Power On Count : 2350 count
+     Temperature : 42 C (107 F)
+   Health Status : Bad
+        Features : S.M.A.R.T., APM, NCQ
+    Drive Letter : F: -- S.M.A.R.T. --------------------------------------------------------------
+ID Cur Wor Thr RawValues(6) Attribute Name
+01 100 100 _16 000000000000 Read Error Rate
+05 100 100 _36 000000000008 Reallocated Sectors Count
+09 _96 _96 __0 00000000701B Power-On Hours
+0C 100 100 __0 00000000092E Power Cycle Count
+C5 100 100 __0 000000000002 Current Pending Sector Count
+C6 100 100 __0 000000000001 Uncorrectable Sector Count
+-- IDENTIFY_DEVICE ---------------------------------------------------------
+000: 427A 3FFF C837 5445 5354 5345 5249 414C
+-- SMART_READ_DATA ---------------------------------------------------------
+000: 10 00 05 13 00 64 64 08 00 00 00 00 00 00 C5 32

@@ -1,0 +1,18 @@
+Roost changelog
+
+1.0.0 - 2026-12-27
+- First public release, MIT licensed.
+- Copy confirmation shown in a small modal dialogue with an OK button,
+  after status-line and UIA announcements were not spoken by NVDA.
+- Copy summary button beside each drive box, labelled with the drive
+  letter, copying that drive's summary to the clipboard.
+- Plain verdict as the first line of each drive box, from the health
+  status: Good, Caution, Bad or Unknown.
+- Each drive in its own labelled read-only box; Tab moves between drives,
+  then Open report and Close; Escape closes.
+- Shows health, temperature, capacity, interface, transfer mode, firmware,
+  sector counts, unsafe shutdowns, media errors, critical warning,
+  percentage used, available spare, error log entries, host reads and
+  writes, power on hours and count, where the drive reports them.
+- Saves Roost Report.txt with serial numbers removed.
+- Uses CrystalDiskInfo 9.9.6 (DiskInfo64.exe) to read the drives.

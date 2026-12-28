@@ -1,0 +1,20 @@
+----------------------------------------------------------------------------
+CrystalDiskInfo 9.9.6 (C) 2008-2026 hiyohiyo
+----------------------------------------------------------------------------
+ (01) EXAMPLE USB FLASH
+----------------------------------------------------------------------------
+       Enclosure : EXAMPLE USB FLASH USB Device
+           Model : EXAMPLE USB FLASH
+        Firmware : ----
+   Serial Number : TESTSERIALUSB001
+       Disk Size : 64.0 GB
+       Interface : USB (Serial ATA)
+   Transfer Mode : ----
+  Power On Hours : ----
+  Power On Count : ----
+     Temperature : ----
+   Health Status : Unknown
+        Features : ----
+    Drive Letter : E:
+-- IDENTIFY_DEVICE ---------------------------------------------------------
+000: 0040 3FFF C837 5445 5354 5345 5249 414C

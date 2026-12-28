@@ -1,0 +1,40 @@
+----------------------------------------------------------------------------
+CrystalDiskInfo 9.9.6 (C) 2008-2026 hiyohiyo
+Crystal Dew World: https://crystalmark.info/
+----------------------------------------------------------------------------
+-- Disk List ---------------------------------------------------------------
+ (01) EXAMPLE NVME 1000 : 1000.2 GB [0/0/0, pd1] - nv
+----------------------------------------------------------------------------
+ (01) EXAMPLE NVME 1000
+----------------------------------------------------------------------------
+           Model : EXAMPLE NVME 1000
+        Firmware : EXFW1000
+   Serial Number : TESTSERIALNVME01
+       Disk Size : 1000.2 GB
+       Interface : NVM Express
+   Transfer Mode : PCIe 4.0 x4 | PCIe 4.0 x4
+  Power On Hours : 6020 hours
+  Power On Count : 755 count
+      Host Reads : 20480 GB
+     Host Writes : 10240 GB
+     Temperature : 41 C (105 F)
+   Health Status : Good (99 %)
+        Features : S.M.A.R.T., TRIM
+    Drive Letter : C:
+-- S.M.A.R.T. --------------------------------------------------------------
+ID RawValues(6) Attribute Name
+01 000000000000 Critical Warning
+02 00000000013A Composite Temperature
+03 000000000064 Available Spare
+04 00000000000A Available Spare Threshold
+05 000000000001 Percentage Used
+0B 0000000002F3 Power Cycles
+0C 000000001784 Power On Hours
+0D 000000000020 Unsafe Shutdowns
+0E 000000000000 Media and Data Integrity Errors
+0F 000000000000 Number of Error Information Log Entries
+-- IDENTIFY_DEVICE ---------------------------------------------------------
+000: 1234 5678 5445 5354 5345 5249 414C 4E56
+010: 4D45 3031 2020 2020 2020 2020 2020 2020
+-- SMART_NVME --------------------------------------------------------------
+000: 00 00 3A 01 64 0A 01 00 00 00 00 00 00 00 00 00
