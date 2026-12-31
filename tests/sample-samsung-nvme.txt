@@ -1,0 +1,32 @@
+----------------------------------------------------------------------------
+CrystalDiskInfo 9.9.6 (C) 2008-2026 hiyohiyo
+Crystal Dew World: https://crystalmark.info/
+----------------------------------------------------------------------------
+-- Disk List ---------------------------------------------------------------
+ (01) Samsung SSD 9100 PRO 4TB : 4000.7 GB [0/0/0, pd1] - nv
+----------------------------------------------------------------------------
+ (01) Samsung SSD 9100 PRO 4TB
+----------------------------------------------------------------------------
+           Model : Samsung SSD 9100 PRO 4TB
+        Firmware : 0B2QNXH7
+   Serial Number : TESTSERIALSAMSUNG01
+       Disk Size : 4000.7 GB
+       Interface : NVM Express
+        Standard : NVM Express 2.0
+   Transfer Mode : PCIe 5.0 x4 | PCIe 5.0 x4
+  Power On Hours : 100 hours
+  Power On Count : 10 count
+      Host Reads : 1000 GB
+     Host Writes : 500 GB
+     Temperature : 40 C (104 F)
+   Health Status : Good (100 %)
+        Features : S.M.A.R.T., TRIM
+    Drive Letter : C:
+-- S.M.A.R.T. --------------------------------------------------------------
+ID RawValues(6) Attribute Name
+01 000000000000 Critical Warning
+03 000000000064 Available Spare
+05 000000000000 Percentage Used
+0D 000000000000 Unsafe Shutdowns
+0E 000000000000 Media and Data Integrity Errors
+0F 000000000000 Number of Error Information Log Entries

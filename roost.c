@@ -1,4 +1,4 @@
-/* Roost 1.0.0
+/* Roost 1.0.1
    Designed by Luminia. Built by AlaPenna, an AI agent (Muse).
    MIT licensed; see LICENSE. CrystalDiskInfo is separately MIT licensed
    by hiyohiyo; see License/COPYRIGHT.txt in the release zip.
@@ -38,6 +38,7 @@ typedef struct {
     char pcount[128];
     char size[128];
     char interface_[128];
+    char standard[128];
     char transfer[128];
     char firmware[128];
     char host_reads[128];
@@ -145,6 +146,7 @@ static int parse_diskinfo(const char *full,DriveInfo *drives,int max_drives){
               if(paren){ *paren=0; size_t L=strlen(d->size);
                   while(L>0&&d->size[L-1]==' ') d->size[--L]=0; } }
             get_field(block,"Interface",d->interface_,sizeof(d->interface_));
+            get_field(block,"Standard",d->standard,sizeof(d->standard));
             get_field(block,"Transfer Mode",d->transfer,sizeof(d->transfer));
             get_field(block,"Firmware",d->firmware,sizeof(d->firmware));
             get_field(block,"Host Reads",d->host_reads,sizeof(d->host_reads));
@@ -212,6 +214,7 @@ static void build_drive_summary(const DriveInfo *d,char *out,size_t n){
     if(d->temp[0]) append_line(out,n,"Temperature: %s\r\n",d->temp);
     if(d->size[0]) append_line(out,n,"Capacity: %s\r\n",d->size);
     if(d->interface_[0]) append_line(out,n,"Interface: %s\r\n",d->interface_);
+    if(d->standard[0]) append_line(out,n,"Standard: %s\r\n",d->standard);
     if(d->transfer[0]) append_line(out,n,"Transfer mode: %s\r\n",d->transfer);
     if(d->firmware[0]) append_line(out,n,"Firmware: %s\r\n",d->firmware);
     if(d->has_realloc) append_line(out,n,"Reallocated sectors: %lld\r\n",d->reallocated);
@@ -304,11 +307,11 @@ int main(int argc,char **argv){
     for(int i=0;i<count;i++){
         DriveInfo *d=&drives[i];
         printf("drive %d: verdict=[%s] model=[%s] letter=[%s] health=[%s] temp=[%s] size=[%s] "
-               "interface=[%s] transfer=[%s] firmware=[%s] reads=[%s] writes=[%s] "
+               "interface=[%s] standard=[%s] transfer=[%s] firmware=[%s] reads=[%s] writes=[%s] "
                "unsafe=%lld media=%lld critical=%lld pct=%lld spare=%lld errlog=%lld "
                "realloc=%lld pending=%lld uncorr=%lld hours=[%s] count=[%s]\n",
                i+1,verdict_for(d->health)?verdict_for(d->health):"(none)",d->model,d->letter,d->health,d->temp,d->size,
-               d->interface_,d->transfer,d->firmware,d->host_reads,d->host_writes,
+               d->interface_,d->standard,d->transfer,d->firmware,d->host_reads,d->host_writes,
                d->has_unsafe?d->unsafe_shutdowns:-1,
                d->has_media?d->media_errors:-1,
                d->has_critical?d->critical_warning:-1,
@@ -473,7 +476,7 @@ static void save_report(const wchar_t *full_redacted){
    stated in the dialogue. */
 static void collect(void){
     g_drive_count=0; g_all_summary[0]=0;
-    cat_w(g_all_summary,65536,L"Roost 1.0.0 summary\r\n\r\n");
+    cat_w(g_all_summary,65536,L"Roost 1.0.1 summary\r\n\r\n");
 
     wchar_t exe[MAX_PATH],txt[MAX_PATH];
     wsprintfW(exe,L"%s\\DiskInfo64.exe",g_dir);
@@ -805,7 +808,7 @@ int WINAPI wWinMain(HINSTANCE hi,HINSTANCE prev,LPWSTR cmdline,int show){
     dt->cx=(short)dlg_w; dt->cy=(short)dlg_h;
     p=(WORD*)(dt+1);
     *p++=0; *p++=0;
-    p=add_str(p,L"Roost 1.0.0");
+    p=add_str(p,L"Roost 1.0.1");
     *p++=9;
     p=add_str(p,L"MS Shell Dlg");
     int y=top;

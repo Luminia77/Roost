@@ -1,5 +1,9 @@
 Roost changelog
 
+1.0.1 - 2026-12-31
+- Shows the Standard field where a drive reports it, such as
+  NVM Express 2.0, in each drive box, the copied summary and the report.
+
 1.0.0 - 2026-12-27
 - First public release, MIT licensed.
 - Copy confirmation shown in a small modal dialogue with an OK button,

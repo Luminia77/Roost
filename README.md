@@ -1,4 +1,4 @@
-# Roost 1.0.0
+# Roost 1.0.1
 
 ## About
 A bird keeps a watchful vigil over its nest. Roost aims to do the same, but with the drives on your computer.
@@ -27,6 +27,7 @@ Depending on what a drive reports, a box can also show:
 - temperature
 - capacity
 - interface
+- standard
 - transfer mode
 - firmware
 - reallocated

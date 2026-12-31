@@ -12,6 +12,7 @@ Crystal Dew World: https://crystalmark.info/
    Serial Number : TESTSERIALNVME01
        Disk Size : 1000.2 GB
        Interface : NVM Express
+        Standard : NVM Express 1.4
    Transfer Mode : PCIe 4.0 x4 | PCIe 4.0 x4
   Power On Hours : 6020 hours
   Power On Count : 755 count
